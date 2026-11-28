@@ -1,4 +1,4 @@
-#My solution O(n), I save the opening brackets into a list with currently open
+#My solution: time complexity O(n), I save the opening brackets into a list with currently open
 
 class Solution:
     def isValid(self, s: str) -> bool:

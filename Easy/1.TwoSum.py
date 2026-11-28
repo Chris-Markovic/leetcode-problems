@@ -1,4 +1,4 @@
-#My solution O(n**2) - brute force
+#My solution: time complexity O(n**2) - brute force
 
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:

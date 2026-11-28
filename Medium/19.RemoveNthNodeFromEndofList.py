@@ -1,4 +1,4 @@
-#My solution O(n) where n = length of linked list, I used a two pinter technique to move one to the end and the other with a delay of n
+#My solution: time complexity O(n) where n = length of linked list, I used a two pinter technique to move one to the end and the other with a delay of n
 
 """
 class ListNode:

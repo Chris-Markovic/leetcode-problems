@@ -1,4 +1,4 @@
-#My solution O(n)
+#My solution: time complexity O(n)
 
 
 # Definition for singly-linked list.

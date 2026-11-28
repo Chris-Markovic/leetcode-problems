@@ -1,4 +1,4 @@
-#My solution O(m*n), I select the current letter which is in the first string in the list at index i, 
+#My solution: time complexity O(m*n), I select the current letter which is in the first string in the list at index i, 
 #then I compare all other letters at index i. If they all match. it does nothing. 
 #If they dont match, it returns the current longest prefix.
 #To not run into "out of range" issues in the for loop, i set it to the length of the shortest string, 

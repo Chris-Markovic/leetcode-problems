@@ -1,4 +1,4 @@
-#My solution O(4**n / sqrt(n)), I used a similar approach as problem 17 by bulding combinations
+#My solution: time complexity O(4**n / sqrt(n)), I used a similar approach as problem 17 by bulding combinations
 #and buidling them only if they are valid
 
 class Solution:

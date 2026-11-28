@@ -1,4 +1,4 @@
-#My solution O(n)
+#My solution: time complexity O(n)
 
 class Solution:
     def convert(self, s: str, numRows: int) -> str:

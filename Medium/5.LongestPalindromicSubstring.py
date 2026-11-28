@@ -1,4 +1,4 @@
-#My solution O(n**2)
+#My solution: time complexity O(n**2)
 
 class Solution:
     def longestPalindrome(self, s: str) -> str:

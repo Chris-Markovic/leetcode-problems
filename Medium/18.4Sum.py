@@ -1,4 +1,4 @@
-#My solution O(n**3), i reused the same pointer tactic as in 3sum and problem 11, 
+#My solution: time complexity O(n**3), i reused the same pointer tactic as in 3sum and problem 11, 
 #but I took 2 initial numbers instead of 1 in 3 sum. 
 
 class Solution:

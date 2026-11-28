@@ -1,4 +1,4 @@
-#My solution O(m * n) where m is the number of lists and n is the number of nodes
+#My solution: time complexity O(m * n) where m is the number of lists and n is the number of nodes
 
 # Definition for singly-linked list.
 class ListNode:

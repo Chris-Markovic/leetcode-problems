@@ -1,4 +1,4 @@
-#My solution O(n) where n = the number of digits (and the sign if there is one)
+#My solution: time complexity O(n) where n = the number of digits (and the sign if there is one)
 
 class Solution:
     def isPalindrome(self, x: int) -> bool:

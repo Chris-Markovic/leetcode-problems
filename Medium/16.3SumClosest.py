@@ -1,4 +1,4 @@
-#My solution O(n**2) - same as the problem 15 since its the same approach
+#My solution: time complexity O(n**2) - same as the problem 15 since its the same approach
 #I reused the logic from problem 15 to search sums of three nums,
 #then i compared the distance of the current pair sum and the closest, changing it if its lower
 

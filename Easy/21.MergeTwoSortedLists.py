@@ -1,4 +1,4 @@
-#My solution O(m+n), I go through the linked lists until one of them is empty, adding the smaller node to the final linked list
+#My solution: time complexity O(m+n), I go through the linked lists until one of them is empty, adding the smaller node to the final linked list
 #After one of the lists  run out, I add the remaining elements to the end of tail, tail basically keeps track of the last node
 
 class ListNode:

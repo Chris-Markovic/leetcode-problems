@@ -1,3 +1,5 @@
+#My solutiion: time complexity O(n)
+
 class Solution:
     def myAtoi(self, s: str) -> int:
         string = list(s)

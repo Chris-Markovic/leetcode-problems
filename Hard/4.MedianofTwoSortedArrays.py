@@ -1,4 +1,4 @@
-#My solution O((m+n) log(m+n))
+#My solution: time complexity O((m+n) log(m+n))
 
 class Solution:
     def findMedianSortedArrays(self, nums1: list[int], nums2: list[int]) -> float:

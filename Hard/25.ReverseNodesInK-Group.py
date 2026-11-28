@@ -1,4 +1,4 @@
-#My solution O(n), I use a probe to check if there are k more nodes, if not, the rest stays as it is
+#My solution: time complexity O(n), I use a probe to check if there are k more nodes, if not, the rest stays as it is
 #Then I reverse the group by pointing each node to the previous one, and link the node before the group (groupPrev)
 #to the new first node. The old first node becomes the last one, so it is groupPrev for the next group
 #The space is O(1), as the task description asked for (follow-up)

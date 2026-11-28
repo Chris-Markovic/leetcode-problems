@@ -1,4 +1,4 @@
-#My solution O(n) where n = number of digits
+#My solution: time complexity O(n) where n = number of digits
 
 class Solution:
     def reverse(self, x: int) -> int:

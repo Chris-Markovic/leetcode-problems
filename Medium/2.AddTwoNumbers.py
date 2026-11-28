@@ -1,4 +1,4 @@
-#My solution O(m+n) - m and n are the lengths of the two linked lists
+#My solution: time complexity O(m+n) - m and n are the lengths of the two linked lists
 
 
 class Solution:

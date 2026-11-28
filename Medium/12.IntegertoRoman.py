@@ -1,4 +1,4 @@
-#My solution O(n) - n = num of digits. I used a dict approach because the lookups are really fast and the amount of elements needed inside it wasnt that much
+#My solution: time complexity O(n) - n = num of digits. I used a dict approach because the lookups are really fast and the amount of elements needed inside it wasnt that much
 #I also considered an approach with separate lists for singles, tens, hundreds and thousands but the dict approach seemed easier
 #If the number could be higher than 3999 as written by the constraints, this approach would be less effficient, but for this task it works well
 

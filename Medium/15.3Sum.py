@@ -1,4 +1,4 @@
-#My solution O(n**2), I used a similar approach as in problem 11 with two pointers where a pointer is moved based on need
+#My solution: time complexity O(n**2), I used a similar approach as in problem 11 with two pointers where a pointer is moved based on need
 #meaning if we need a smaller number we move the pointer2 since the list is sorted so moving left always gives a lower number
 
 class Solution:

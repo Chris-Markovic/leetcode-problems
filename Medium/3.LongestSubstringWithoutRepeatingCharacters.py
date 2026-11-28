@@ -1,4 +1,4 @@
-#My solution O(n**3) - inefficient and slow solution, best solution = sliding window O(n)
+#My solution: time complexity O(n**3) - inefficient and slow solution, best solution = sliding window O(n)
 
 class Solution:
     def lengthOfLongestSubstring(self, s: str) -> int:

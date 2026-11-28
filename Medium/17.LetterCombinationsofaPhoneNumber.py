@@ -1,4 +1,4 @@
-#My solution O(4**n * n) - brute force solution, but to find every combination it is necessary. 
+#My solution: time complexity O(4**n * n) - brute force solution, but to find every combination it is necessary. 
 
 class Solution:
     def letterCombinations(self, digits: str) -> list[str]:
