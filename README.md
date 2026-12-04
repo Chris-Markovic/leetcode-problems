@@ -20,7 +20,7 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 
 | Easy | Medium | Hard | Total |
 |:----:|:------:|:----:|:-----:|
-| 9    | 16      | 5    | 30    |
+| 9    | 17      | 5    | 31    |
 
 ## Solutions
 
@@ -56,6 +56,6 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | [Python](Easy/28.FindtheIndexoftheFirstOccurrenceinaString.py) | O(n*m) |
 | 29 | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | Medium | [Python](Medium/29.DivideTwoIntegers.py) | O((log n)^2) |
 | 30 | [Substring with Concatenation of All Words](https://leetcode.com/problems-substring-with-concatenation-of-all-words/) | Hard | [Python](Hard/30.SubstringwithConcatenationofAllWords.py) | O(n*k*w) |
+| 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | [Python](Medium/31.NextPermutation.py) | O(n) |
 
 *n = length of the input (for numbers, the number of digits), m and n = lengths of the two inputs*
-e
