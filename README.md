@@ -20,7 +20,7 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 
 | Easy | Medium | Hard | Total |
 |:----:|:------:|:----:|:-----:|
-| 9    | 18      | 6    | 33    |
+| 9    | 19      | 6    | 34    |
 
 ## Solutions
 
@@ -59,5 +59,6 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 | 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | [Python](Medium/31.NextPermutation.py) | O(n) |
 | 32 | [Longest Valid Parentheses](https://leetcode.com/longest-valid-parentheses/) | Hard | [Python](Hard/32.LongestValidParentheses.py) | O(n) |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/search-in-rotated-sorted-array/) | Medium | [Python](Medium/33.SearchinRotatedSortedArray.py) | O(log n) |
+| 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | [Python](Medium/34.FindFirstandLastPositionofElementinSortedArray.py) | O(log n) |
 
 *n = length of the input (for numbers, the number of digits), m and n = lengths of the two inputs*
