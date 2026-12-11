@@ -20,7 +20,7 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 
 | Easy | Medium | Hard | Total |
 |:----:|:------:|:----:|:-----:|
-| 10    | 20      | 6    | 35    |
+| 10    | 21      | 6    | 37    |
 
 ## Solutions
 
@@ -62,5 +62,6 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 | 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | [Python](Medium/34.FindFirstandLastPositionofElementinSortedArray.py) | O(log n) |
 | 35 | [Search Insert Posiiton](https://leetcode.com/search-insert-position/) | Easy | [Python](Easy/35.SearchInsertPosition.py) | O(log n) |
 | 36 | [Valid Sudoku](https://leetcode.com/valid-sudoku/) | Medium | [Python](Medium/36.ValidSudoku.py) | O(1) |
+| 38 | [Count and Say](https://leetcode.com/count-and-say/) | Medium | [Python](Medium/38.CountAndSay.py) | O(m*n) |
 
 *n = length of the input (for numbers, the number of digits), m and n = lengths of the two inputs*
