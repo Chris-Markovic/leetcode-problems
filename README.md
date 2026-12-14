@@ -20,7 +20,7 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 
 | Easy | Medium | Hard | Total |
 |:----:|:------:|:----:|:-----:|
-| 10    | 23      | 6    | 39    |
+| 10    | 23      | 7    | 40    |
 
 ## Solutions
 
@@ -62,7 +62,8 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 | 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | [Python](Medium/34.FindFirstandLastPositionofElementinSortedArray.py) | O(log n) |
 | 35 | [Search Insert Posiiton](https://leetcode.com/search-insert-position/) | Easy | [Python](Easy/35.SearchInsertPosition.py) | O(log n) |
 | 36 | [Valid Sudoku](https://leetcode.com/valid-sudoku/) | Medium | [Python](Medium/36.ValidSudoku.py) | O(1) |
+| 37 | [Sudoku Solver](https://leetcode.com/sudoku-solver/) | Hard | [Python](Medium/37.SudokuSolver.py) | O(9^e) |
 | 38 | [Count and Say](https://leetcode.com/count-and-say/) | Medium | [Python](Medium/38.CountAndSay.py) | O(m*n) |
 | 39 | [Combination Sum](https://leetcode.com/combination-sum/) | Medium | [Python](Medium/39.CombinationSum.py) | O(n^(t/m)) |
-| 39 | [Combination Sum II](https://leetcode.com/combination-sum-ii/) | Medium | [Python](Medium/40.CombinationSum2.py) | O(n*2^n) |
+| 40 | [Combination Sum II](https://leetcode.com/combination-sum-ii/) | Medium | [Python](Medium/40.CombinationSum2.py) | O(n*2^n) |
 *n = length of the input (for numbers, the number of digits), m and n = lengths of the two inputs*
