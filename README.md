@@ -20,7 +20,7 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 
 | Easy | Medium | Hard | Total |
 |:----:|:------:|:----:|:-----:|
-| 10    | 23      | 7    | 40    |
+| 10    | 23      | 8    | 41    |
 
 ## Solutions
 
@@ -66,4 +66,5 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 | 38 | [Count and Say](https://leetcode.com/count-and-say/) | Medium | [Python](Medium/38.CountAndSay.py) | O(m*n) |
 | 39 | [Combination Sum](https://leetcode.com/combination-sum/) | Medium | [Python](Medium/39.CombinationSum.py) | O(n^(t/m)) |
 | 40 | [Combination Sum II](https://leetcode.com/combination-sum-ii/) | Medium | [Python](Medium/40.CombinationSum2.py) | O(n*2^n) |
+| 41 | [First Missing Positive](https://leetcode.com/first-missing-positive/) | Hard | [Python](Hard/41.FirstMissingPositive.py) | O(n) |
 *n = length of the input (for numbers, the number of digits), m and n = lengths of the two inputs*
