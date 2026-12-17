@@ -20,7 +20,7 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 
 | Easy | Medium | Hard | Total |
 |:----:|:------:|:----:|:-----:|
-| 10    | 23      | 8    | 41    |
+| 10    | 23      | 9    | 42    |
 
 ## Solutions
 
@@ -67,4 +67,5 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 | 39 | [Combination Sum](https://leetcode.com/combination-sum/) | Medium | [Python](Medium/39.CombinationSum.py) | O(n^(t/m)) |
 | 40 | [Combination Sum II](https://leetcode.com/combination-sum-ii/) | Medium | [Python](Medium/40.CombinationSum2.py) | O(n*2^n) |
 | 41 | [First Missing Positive](https://leetcode.com/first-missing-positive/) | Hard | [Python](Hard/41.FirstMissingPositive.py) | O(n) |
+| 42 | [Trapping Rain Water](https://leetcode.com/trapping-rain-water/) | Hard | [Python](Hard/42.TrappingRainWater.py) | O(n) |
 *n = length of the input (for numbers, the number of digits), m and n = lengths of the two inputs*
