@@ -72,4 +72,12 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 | 44 | [Wildcard Matching](https://leetcode.com/wildcard-matching/) | Hard | [Python](Hard/44.WildcardMatching.py) | O(2^n) |
 | 45 | [Jump game II](https://leetcode.com/jump-game-ii/) | Medium | [Python](Medium/45.JumpGame2.py) | O(n*k) |
 
+## NeetCode 150 (https://neetcode.io/roadmap):
+
+| #  | Problem | Difficulty | Solution | Time |
+|----|---------|------------|----------|------|
+| 217 | [Contains Duplicates](https://leetcode.com/contains-duplicates/) | Easy | [Python](Easy/217.ContainsDuplicates.py) | O(n) |
+
+
+
 *n = length of the input (for numbers, the number of digits), m and n = lengths of the two inputs*
