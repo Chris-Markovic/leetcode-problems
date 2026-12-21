@@ -24,7 +24,7 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 
 | Easy | Medium | Hard | Total |
 |:----:|:------:|:----:|:-----:|
-| 11    | 25      | 10    | 46    |
+| 12    | 25      | 10    | 47    |
 
 ## Solutions
 
@@ -82,7 +82,10 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 
 | #  | Problem | Difficulty | Solution | Time |
 |----|---------|------------|----------|------|
-| 217 | [Contains Duplicates](https://leetcode.com/contains-duplicate/) | Easy | [Python](Easy/217.ContainsDuplicates.py) | O(n) |
+# Arrays & Hashing:
+| 217 | [Contains Duplicate](https://leetcode.com/contains-duplicate/) | Easy | [Python](Easy/217.ContainsDuplicates.py) | O(n) |
+| 242 | [Valid Anagram](https://leetcode.com/valid-anagram/) | Easy | [Python](Easy/242.ValidAnagram.py) | O(n) |
+
 
 
 
