@@ -1,10 +1,15 @@
-#My solution: time complexity O(n**2) - brute force
+#My solution: time complexity O(n) - I used a dict to remember seen values and their index for O(1) lookup
 
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
+        seen = {}
         for i in range(len(nums)):
-            for j in range(i + 1, len(nums)):
-                if nums[i] + nums[j] == target:
-                    return [i, j]
+            seen[nums[i]] = i
+
+        for i in range(len(nums)):
+            need = target - nums[i]
+            if need in seen and seen[need] != i:
+                return [i, seen[need]]
+
 
 

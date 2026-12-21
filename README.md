@@ -30,7 +30,7 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 
 | #  | Problem | Difficulty | Solution | Time |
 |----|---------|------------|----------|------|
-| 1  | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [Python](Easy/1.TwoSum.py) | O(n^2) |
+| 1  | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [Python](Easy/1.TwoSum.py) | O(n) |
 | 2  | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | [Python](Medium/2.AddTwoNumbers.py) | O(m + n) |
 | 3  | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | [Python](Medium/3.LongestSubstringWithoutRepeatingCharacters.py) | O(n) |
 | 4  | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | [Python](Hard/4.MedianofTwoSortedArrays.py) | O((m + n) log(m + n)) |
@@ -85,6 +85,7 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 |----|---------|------------|----------|------|
 | 217 | [Contains Duplicate](https://leetcode.com/contains-duplicate/) | Easy | [Python](Easy/217.ContainsDuplicates.py) | O(n) |
 | 242 | [Valid Anagram](https://leetcode.com/valid-anagram/) | Easy | [Python](Easy/242.ValidAnagram.py) | O(n) |
+| 1  | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [Python](Easy/1.TwoSum.py) | O(n) |
 
 
 
