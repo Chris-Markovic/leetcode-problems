@@ -82,7 +82,7 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 
 | #  | Problem | Difficulty | Solution | Time |
 |----|---------|------------|----------|------|
-| 217 | [Contains Duplicates](https://leetcode.com/contains-duplicates/) | Easy | [Python](Easy/217.ContainsDuplicates.py) | O(n) |
+| 217 | [Contains Duplicates](https://leetcode.com/contains-duplicate/) | Easy | [Python](Easy/217.ContainsDuplicates.py) | O(n) |
 
 
 
