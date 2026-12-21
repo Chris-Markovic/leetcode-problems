@@ -80,9 +80,9 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 
 ## NeetCode 150 Solutions:
 
+### Arrays & Hashing:
 | #  | Problem | Difficulty | Solution | Time |
 |----|---------|------------|----------|------|
-# Arrays & Hashing:
 | 217 | [Contains Duplicate](https://leetcode.com/contains-duplicate/) | Easy | [Python](Easy/217.ContainsDuplicates.py) | O(n) |
 | 242 | [Valid Anagram](https://leetcode.com/valid-anagram/) | Easy | [Python](Easy/242.ValidAnagram.py) | O(n) |
 
