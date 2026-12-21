@@ -4,6 +4,10 @@ My solutions to LeetCode problems, written in Python 3.
 
 I'm trying to solve at least one problem every day to practice algorithms and data structures and to get better at problem solving. Each file has my solution and its time complexity at the top.
 
+# NeetCode 150 (https://neetcode.io/roadmap)
+
+After solving 45 problems in order, I decided to follow a roadmap called NeetCode 150 - 150 leetcode problems grouped by topic, going from easy to more difficult tasks on a certain topic, which will help me learn core concepts, algorithms and data structures better than randomly jumping from topic to topic.
+
 ## Structure
 
 Solutions are sorted by difficulty:
@@ -20,7 +24,7 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 
 | Easy | Medium | Hard | Total |
 |:----:|:------:|:----:|:-----:|
-| 10    | 25      | 10    | 45    |
+| 11    | 25      | 10    | 46    |
 
 ## Solutions
 
@@ -72,7 +76,7 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 | 44 | [Wildcard Matching](https://leetcode.com/wildcard-matching/) | Hard | [Python](Hard/44.WildcardMatching.py) | O(2^n) |
 | 45 | [Jump game II](https://leetcode.com/jump-game-ii/) | Medium | [Python](Medium/45.JumpGame2.py) | O(n*k) |
 
-## NeetCode 150 (https://neetcode.io/roadmap):
+## NeetCode 150 Solutions:
 
 | #  | Problem | Difficulty | Solution | Time |
 |----|---------|------------|----------|------|
