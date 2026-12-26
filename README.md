@@ -24,7 +24,7 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 
 | Easy | Medium | Hard | Total |
 |:----:|:------:|:----:|:-----:|
-| 12    | 27      | 10    | 49    |
+| 12    | 28      | 10    | 50    |
 
 ## Solutions
 
@@ -88,6 +88,7 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 | 1  | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [Python](Easy/1.TwoSum.py) | O(n) |
 | 49  | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | [Python](Medium/49.GroupAnagrams.py) | O(n * k logk) |
 | 347  | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | [Python](Medium/347.TopKFrequentElements.py) | O(n * logn) |
+| 271  | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode_strings/) | Medium | [Python](Medium/271.EncodeAndDecodeStrings.py) | O(n) |
 
 
 
