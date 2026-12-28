@@ -90,6 +90,7 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 | 347  | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | [Python](Medium/347.TopKFrequentElements.py) | O(n * logn) |
 | 271  | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode_strings/) | Medium | [Python](Medium/271.EncodeAndDecodeStrings.py) | O(n) |
 | 238  | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | [Python](Medium/238.ProductOfArrayExceptSelf.py) | O(n) |
+| 36 | [Valid Sudoku](https://leetcode.com/valid-sudoku/) | Medium | [Python](Medium/36.ValidSudoku.py) | O(1) |
 
 
 
