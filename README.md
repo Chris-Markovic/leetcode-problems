@@ -24,7 +24,7 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 
 | Easy | Medium | Hard | Total |
 |:----:|:------:|:----:|:-----:|
-| 12    | 29      | 10    | 51    |
+| 12    | 30      | 10    | 52    |
 
 ## Solutions
 
@@ -91,7 +91,7 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 | 271  | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode_strings/) | Medium | [Python](Medium/271.EncodeAndDecodeStrings.py) | O(n) |
 | 238  | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | [Python](Medium/238.ProductOfArrayExceptSelf.py) | O(n) |
 | 36 | [Valid Sudoku](https://leetcode.com/valid-sudoku/) | Medium | [Python](Medium/36.ValidSudoku.py) | O(1) |
-
+| 128 | [Longest Consecutive Sequence](https://leetcode.com/longest-consecutive-sequence/) | Medium | [Python](Medium/128.LongestConsecutiveSequence.py) | O(n) |
 
 
 *n = length of the input (for numbers, the number of digits), m and n = lengths of the two inputs*
