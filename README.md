@@ -93,5 +93,10 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 | 36 | [Valid Sudoku](https://leetcode.com/valid-sudoku/) | Medium | [Python](Medium/36.ValidSudoku.py) | O(1) |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/longest-consecutive-sequence/) | Medium | [Python](Medium/128.LongestConsecutiveSequence.py) | O(n) |
 
+### Stack:
+| #  | Problem | Difficulty | Solution | Time |
+|----|---------|------------|----------|------|
+| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | [Python](Easy/20.ValidParentheses.py) | O(n) |
+
 
 *n = length of the input (for numbers, the number of digits), m and n = lengths of the two inputs*
