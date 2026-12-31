@@ -24,7 +24,7 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 
 | Easy | Medium | Hard | Total |
 |:----:|:------:|:----:|:-----:|
-| 12    | 30      | 10    | 52    |
+| 12    | 31      | 10    | 53    |
 
 ## Solutions
 
@@ -97,6 +97,7 @@ Each file is named after the problem number and title, for example Easy/1.TwoSum
 | #  | Problem | Difficulty | Solution | Time |
 |----|---------|------------|----------|------|
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | [Python](Easy/20.ValidParentheses.py) | O(n) |
+| 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Medium | [Python](Medium/155.MinStack.py) | O(1) |
 
 
 *n = length of the input (for numbers, the number of digits), m and n = lengths of the two inputs*
